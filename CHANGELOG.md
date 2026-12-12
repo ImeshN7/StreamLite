@@ -4,19 +4,12 @@ All notable changes to StreamLite. The section for the current version is used a
 
 ## Unreleased
 
-## 1.2.0-beta2
+## 1.2.0
 
-Beta, for testing.
-
-- **Rewind live streams:** a live stream or a live-updating recording (for example a Twitch VOD that is still growing) now shows its timestamp and a seek bar, so you can rewind instead of being stuck at the newest part. The right-hand label shows how far behind live you are (for example `-12:30  LIVE`); tap it to jump back to live. Streams that have no rewind window still show `LIVE` only.
-
-## 1.2.0-beta1
-
-Beta, for testing.
-
-- **Fix #5:** coming back from background audio now works for playlists opened from a file on the device. The list is reused instead of being read again, local lists are cached, and live streams no longer resume at a negative position.
-- **Open a file from this device (#6):** new button on the home screen to pick a video, audio file or an .m3u / .m3u8 / .pls list from storage.
-- **Fix #7:** background audio recovers from live stream hiccups (jump back to the live edge), retries more kinds of network errors, and after the retries run out it keeps waiting and resumes by itself when a connection returns.
+- **Rewind live streams:** a live stream or a live-updating recording (for example a Twitch VOD that is still growing) now shows its timestamp and a seek bar, so you can rewind instead of being stuck at the newest part. The right-hand label shows how far behind live you are (for example `-12:30  LIVE`); tap it to jump back to live. Streams with no rewind window still show `LIVE` only.
+- **Open a file from this device:** new button on the home screen to pick a video, audio file or an .m3u / .m3u8 / .pls list from storage.
+- **Fix: coming back from background audio** now works for playlists opened from a file on the device. The list is reused instead of being read again, local lists are cached, and live streams no longer resume at a negative position.
+- **Fix: background audio keeps going** through live stream hiccups (it jumps back to the live edge), retries more kinds of network errors, and after the retries run out it waits and resumes by itself when a connection returns.
 
 ## 1.1.0
 
